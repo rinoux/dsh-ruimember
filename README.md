@@ -23,6 +23,10 @@
 - 开始输入时建议立即隐藏，清空草稿后会重新出现；
 - 长期记忆纯本地存储于 `~/.dsh/memory/MEMORIES.md`，随时可直接阅读和编辑。
 
+## 效果预览
+
+![Ruimember 流光输入预测效果图](./docs/preview.png)
+
 ## 核心特性
 
 - **流光输入预测**：在空输入框占位位置渲染单行彩色渐变流光建议（遵守系统 `prefers-reduced-motion` 减弱动态效果），右侧附带 `Tab / Enter` 键帽提示；仅在回合真正结束且无排队消息、无附件、无待处理交互时显示。
@@ -36,14 +40,14 @@
 
 ```mermaid
 flowchart LR
-  A["Agent 回合结束 & 输入框为空"] --> B["POST /plugins/ruimember/predict"]
+  A["Agent 回合结束且输入框为空"] --> B["POST /plugins/ruimember/predict"]
   B --> C["展示单行彩色流光虚影"]
-  C -->|"按 Tab / Enter"| D["写入草稿（由用户自行发送）"]
-  C -->|"直接发送不同内容"| E["未采纳差异分析"]
-  E --> F["candidates/&lt;session&gt;/&lt;uuid&gt;.md"]
-  F -->|"定时整理（默认 30 分钟）"| G["~/.dsh/memory/MEMORIES.md"]
-  G -->|"完整记忆（含风格画像）"| B
-  G -->|"过滤口癖类后注入"| H["主对话 Agent System Prompt"]
+  C -->|按 Tab 或 Enter| D["写入草稿，由用户自行发送"]
+  C -->|发送不同内容| E["未采纳差异分析"]
+  E --> F["candidates/session/uuid.md"]
+  F -->|定时整理| G["MEMORIES.md"]
+  G -->|完整记忆含风格画像| B
+  G -->|过滤口癖类后注入| H["主对话 Agent System Prompt"]
 ```
 
 ## 安装与使用
