@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ruimember",
+    "description": "Ruimember is a composer-prediction and long-term-memory plugin for DeepSeek Harness. After an agent reply, it predicts the next user message as animated flowing-colour text: press Tab or Enter to insert it into the draft without sending; typing hides it and clearing the draft brings it back. When a shown suggestion is not adopted and a different message is sent, candidates are silently recorded under ~/.dsh/memory/candidates/<session>/ and periodically curated into ~/.dsh/memory/MEMORIES.md. Global and current-project memories are automatically injected into the main Agent and later predictions; the memory tool can add, search, list, or remove memories. Prediction, non-adoption analysis, and curation use the profile's default model (or a configured provider/model) and send relevant conversation, candidate, and memory text."
+  }
+}

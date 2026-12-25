@@ -1,0 +1,9 @@
+- insert:
+    - id: ruimember
+      name: '@local/ruimember'
+      config:
+        reasoningEffort: low
+        maxTokens: 2000
+        timeoutMs: 20000
+        maxContextChars: 12000
+        curationIntervalMinutes: 30

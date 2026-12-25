@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ruimember",
+    "description": "Ruimember 是 DeepSeek Harness 的输入框预测 + 长期记忆插件。Agent 完成一轮回复后，用带彩色流光的浅色文字预测下一条用户消息；按 Tab 或回车写入草稿，不会自动发送，开始输入会隐藏，清空输入框后重新出现。未采纳建议而发送另一条消息时，会静默记录候选到 ~/.dsh/memory/candidates/<会话>/，并定时整理进 ~/.dsh/memory/MEMORIES.md；主 Agent 与后续预测会自动参考全局和当前项目的长期记忆，memory 工具可用于添加、搜索、查看或删除记忆。预测、未采纳分析和候选整理使用 profile 的默认模型（或配置的 provider/model），发送相关会话、候选与记忆文本。"
+  }
+}
